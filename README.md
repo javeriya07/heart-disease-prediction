@@ -1,15 +1,31 @@
+# ❤️ Heart Disease Prediction System
 
-# Heart Disease Prediction using Machine Learning
+## 📌 Project Description
+This project is a **Heart Disease Prediction System** built using Machine Learning.  
+It predicts whether a person is likely to have heart disease based on medical input parameters.
 
-## Overview
-This project predicts the likelihood of heart disease using ML.
+---
 
-## How to Run
-1. Install dependencies:
-   pip install -r requirements.txt
+## 🚀 Features
+✔ Predicts heart disease risk  
+✔ User-friendly interface  
+✔ Fast and accurate results  
+✔ Uses trained Machine Learning model  
 
-2. Train model:
-   python train_model.py
+---
 
-3. Predict:
-   python predict.py
+## 🛠️ Tech Stack
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib (optional)
+- Django / Flask (if used)
+
+---
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+```bash
+git clone https://github.com/javeriya07/your-repo-name.git
